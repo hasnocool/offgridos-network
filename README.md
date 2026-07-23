@@ -1,1 +1,3 @@
-# offgridos-network\n\nNetwork and communications defaults for OffGridOS.\n
+# offgridos-network
+
+Network and communications defaults for OffGridOS.
