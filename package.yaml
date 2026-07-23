@@ -1,0 +1,5 @@
+name: offgridos-network
+version: 0.1.0
+description: Network and communications defaults for OffGridOS.
+kind: workspace-package
+rootfs: rootfs

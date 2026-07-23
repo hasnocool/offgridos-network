@@ -1,0 +1,58 @@
+# OffGridOS Communications Configuration
+communications:
+  # Meshtastic/LoRa
+  meshtastic:
+    enabled: true
+    serial_port: "/dev/ttyUSB0"
+    baud_rate: 115200
+    region: "US"  # US, EU, etc.
+    
+  # LoRa configuration
+  lora:
+    enabled: true
+    frequency: 915000000  # 915 MHz (US)
+    bandwidth: 125000
+    spreading_factor: 7
+    coding_rate: 5
+
+  # SDR (Software Defined Radio)
+  sdr:
+    enabled: true
+    devices:
+      - type: "rtlsdr"
+        enabled: true
+      - type: "hackrf"
+        enabled: true
+    
+    # SDR services
+    services:
+      # FM Radio reception
+      fm_radio:
+        enabled: true
+        frequencies:
+          - 88.1
+          - 91.1
+          - 94.3
+          - 97.1
+          - 99.1
+          - 101.1
+          - 103.1
+          - 105.1
+      
+      # AIS (boat tracking)
+      ais:
+        enabled: false
+        frequency: 161975000  # 161.975 MHz
+      
+      # ADS-B (aircraft tracking)
+      adsb:
+        enabled: false
+        frequency: 1090000000  # 1090 MHz
+
+  # Future: HF, AREDN, DTN
+  hf:
+    enabled: false
+  aredn:
+    enabled: false
+  dtn:
+    enabled: false
